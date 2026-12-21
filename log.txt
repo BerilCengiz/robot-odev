@@ -1,0 +1,28 @@
+[23:00:26] === Program başladı ===
+[23:00:26] Alma noktası P: (1, 8), Birakma noktasi D: (1, 1)
+[23:00:36] Komut: D -> Konum (0, 1)
+[23:00:36] Durum: BEKLEME -> YUKSUZ HAREKET
+[23:00:37] Komut: D -> Konum (0, 2)
+[23:00:37] Komut: D -> Konum (0, 3)
+[23:00:38] Komut: D -> Konum (0, 4)
+[23:00:38] Komut: D -> Konum (0, 5)
+[23:00:38] Komut: D -> Konum (0, 6)
+[23:00:38] Komut: D -> Konum (0, 7)
+[23:00:39] Komut: D -> Konum (0, 8)
+[23:00:40] Komut: DS -> Gecersiz komut
+[23:00:46] Komut: S -> Konum (1, 8)
+[23:00:52] Komut: AL -> Yuk alindi, Konum (1, 8)
+[23:00:52] Durum: YUKSUZ HAREKET -> YUKLU HAREKET
+[23:00:55] Komut: A -> Konum (1, 7)
+[23:00:55] Komut: A -> Konum (1, 6)
+[23:01:17] Komut: A -> Konum (1, 5)
+[23:01:19] Komut: A -> Konum (1, 4)
+[23:01:25] Komut: A -> Konum (1, 3)
+[23:01:27] Komut: A -> Reddedildi(engel), Konum (1, 3)
+[23:01:29] Komut: W -> Konum (0, 3)
+[23:01:30] Komut: A -> Konum (0, 2)
+[23:01:31] Komut: A -> Konum (0, 1)
+[23:01:31] Komut: S -> Konum (1, 1)
+[23:01:34] Komut: BIRAK -> Yük birakildi, Konum (1, 1)
+[23:01:34] Durum: YUKLU HAREKET -> GOREV TAMAMLANDI
+[23:01:34] Görev tamamlandi. Toplam adim sayisi: 18
