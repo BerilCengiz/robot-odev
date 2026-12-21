@@ -74,12 +74,10 @@ Her komut ve her durum değişikliği zaman damgasıyla `log.txt` dosyasına ekl
 * `global` kelimesinin ne işe yaradığını ilk başta anlamamıştım. Fonksiyonun içinde dışarıdaki bir değişkeni değiştirecekse `global` yazılması gerektiğini, sadece okuyorsa gerekmediğini deneyip gördüm.
 * BFS mantığını ilk başta anlamakta zorlandım. Kendim kağıda ızgara çizip elle takip edince oturdu.
 
-## Ekran kaydı
-
 <!-- Linki veya dosya adını yaz -->
 
 ## Kaynaklar
 
 * **Claude:** Programı adım adım birlikte yazdım. Her adımda kodu elle yazdım, açıklamalarını okuyup anlamaya çalıştım, anlamadığım hataları sorarak ilerledim. BFS algoritmasının mantığını da buradan öğrendim.
-* 
+
 
