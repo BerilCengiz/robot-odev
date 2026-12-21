@@ -9,7 +9,7 @@ Amaç terminalde çalışan, tek dosyalık (`robot.py`) basit bir robot simülas
 |`robot.py`|Programın kendisi|
 |`log.txt`|Örnek bir çalıştırmanın kaydı|
 |`README.md`|Bu dosya|
-|Ekran kaydı|<!-- BURAYA LİNKİ YAZ veya dosya adını yaz (örn. ekran-kaydi.mp4) -->|
+
 
 ## Nasıl çalıştırılır
 
